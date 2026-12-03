@@ -126,29 +126,32 @@ elif page == "Skills":
 
 
 elif page == "Projects":
+
+elif page == "Projects":
     st.title("Academic Projects & Practical Work")
 
     projects = [
         (
             "Ather – Business Strategy Capstone",
-            "Studied the electric vehicle industry, business challenges, "
-            "customer concerns and Ather's business model through "
-            "practitioner interaction and team research."
-        ),
-        (
-            "Diamond Matrimonial Services – Digital Marketing",
-            "Worked on LinkedIn business page development, brand "
-            "positioning, target audience and Instagram content planning."
+            "Studied the electric vehicle industry, customer concerns, "
+            "business model, market challenges and strategic opportunities "
+            "through team research and practitioner interaction."
         ),
         (
             "Retail Business – Financial Analysis",
-            "Worked on retail cost analysis, contribution margin, "
-            "CVP analysis and an Excel-based business dashboard."
+            "Worked on retail business cost analysis, contribution margin, "
+            "CVP analysis, financial calculations and an Excel-based "
+            "business dashboard."
         ),
         (
             "Retail Industry – Economics Field Study",
-            "Studied a clothing retail business through owner interaction, "
-            "business observations and economic analysis."
+            "Conducted a field study of a clothing retail business through "
+            "owner interaction, business observations and economic analysis."
+        ),
+        (
+            "Diamond Matrimonial Services – Social Media Marketing",
+            "Worked on LinkedIn business page development, brand positioning, "
+            "target audience identification and Instagram content planning."
         )
     ]
 
@@ -156,11 +159,6 @@ elif page == "Projects":
         with st.container(border=True):
             st.subheader(title)
             st.write(description)
-            st.caption(
-                "Project evidence and individual contribution "
-                "will be added here."
-            )
-
 
 elif page == "Certifications":
     st.title("Certifications & Learning")
