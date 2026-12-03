@@ -124,9 +124,6 @@ elif page == "Skills":
         - Streamlit – Learning
         """)
 
-
-elif page == "Projects":
-
 elif page == "Projects":
     st.title("Academic Projects & Practical Work")
 
