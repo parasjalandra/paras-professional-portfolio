@@ -124,31 +124,31 @@ elif page == "Skills":
         - Streamlit – Learning
         """)
 
+
 elif page == "Projects":
     st.title("Academic Projects & Practical Work")
 
     projects = [
         (
             "Ather – Business Strategy Capstone",
-            "Studied the electric vehicle industry, business challenges,
-            customer concerns and Ather's business model through
-            a practitioner interview and team research."
+            "Studied the electric vehicle industry, business challenges, "
+            "customer concerns and Ather's business model through "
+            "practitioner interaction and team research."
         ),
         (
             "Diamond Matrimonial Services – Digital Marketing",
-            "Worked on LinkedIn business page development,
-            brand positioning, target audience and Instagram
-            content planning."
+            "Worked on LinkedIn business page development, brand "
+            "positioning, target audience and Instagram content planning."
         ),
         (
             "Retail Business – Financial Analysis",
-            "Worked on retail cost analysis, contribution margin,
-            CVP analysis and an Excel-based business dashboard."
+            "Worked on retail cost analysis, contribution margin, "
+            "CVP analysis and an Excel-based business dashboard."
         ),
         (
             "Retail Industry – Economics Field Study",
-            "Studied a clothing retail business through owner
-            interaction, business observations and economic analysis."
+            "Studied a clothing retail business through owner interaction, "
+            "business observations and economic analysis."
         )
     ]
 
@@ -160,6 +160,7 @@ elif page == "Projects":
                 "Project evidence and individual contribution "
                 "will be added here."
             )
+
 
 elif page == "Certifications":
     st.title("Certifications & Learning")
