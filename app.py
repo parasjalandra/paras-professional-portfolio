@@ -75,54 +75,113 @@ if page == "Home":
     - AI and Future of Work
     """)
 
+    
 elif page == "About Me":
     st.title("About Me")
+
+    st.header("Hello, I am Paras Jalandra")
+
+    st.subheader(
+        "MBA Student | Business & Marketing Enthusiast"
+    )
+
     st.write("""
-    Hello! I am Paras Jalandra, an MBA student at the
-    Fortune Institute of International Business (FIIB), New Delhi.
+    I am an MBA student with an academic background
+    in Hotel Management and a growing interest in
+    Marketing, Digital Marketing and Business Strategy.
 
-    I completed my graduation in Hotel Management and later
-    pursued an MBA to develop my understanding of business,
-    marketing and management.
+    During my MBA journey, I have worked on academic
+    projects, live business assignments and practical
+    research activities.
 
-    I am interested in digital marketing, brand strategy,
-    business analysis and the changing role of AI in business.
+    These experiences have helped me understand how
+    businesses operate, attract customers and make
+    informed decisions.
 
-    My objective is to combine business understanding,
-    analytical thinking and practical skills to contribute
-    to an organisation.
+    I am particularly interested in understanding how
+    marketing, technology, data and Artificial
+    Intelligence can help organisations improve
+    their business performance.
     """)
+
+    st.subheader("My Career Interests")
+
+    st.markdown("""
+    - Digital Marketing
+    - Brand Management
+    - Business Strategy
+    - Marketing Analytics
+    - Business Development
+    """)
+
+    st.subheader("My Career Goal")
+
+    st.write("""
+    My goal is to develop practical business knowledge,
+    improve my professional skills and build a career
+    in marketing and business management.
+    """)
+
 
     st.subheader("Education")
     st.write("**MBA / PGDM** – FIIB, New Delhi")
     st.write("**Graduation** – Hotel Management")
 
 elif page == "Skills":
-    st.title("Skills & Capabilities")
+    st.title("My Skills & Competencies")
+
+    st.write(
+        "Skills I have developed through my MBA, "
+        "academic projects and practical learning."
+    )
 
     col1, col2 = st.columns(2)
 
     with col1:
-        st.subheader("Business Skills")
-        st.write("""
-        - Business Research
+        st.subheader("Marketing Skills")
+        st.markdown("""
         - Digital Marketing
+        - Social Media Marketing
         - Brand Positioning
+        - Market Research
+        - STP Analysis
+        - Content Planning
+        """)
+
+        st.subheader("Business Skills")
+        st.markdown("""
         - Business Strategy
-        - Market Analysis
-        - Presentation Skills
+        - Business Research
+        - Customer Understanding
+        - Lead Attribution
+        - Problem Solving
         """)
 
     with col2:
-        st.subheader("Tools & Analytical Skills")
-        st.write("""
-        - Microsoft Excel
-        - Data Analysis
-        - PowerPoint
-        - AI Tools – Learning & Application
-        - GitHub – Learning
-        - Streamlit – Learning
+        st.subheader("Analytical Skills")
+        st.markdown("""
+        - Financial Analysis
+        - Cost Analysis
+        - CVP Analysis
+        - Data Interpretation
+        - Excel-based Reporting
         """)
+
+        st.subheader("Technical Skills")
+        st.markdown("""
+        - Microsoft Excel
+        - Microsoft PowerPoint
+        - Canva
+        - LinkedIn
+        - Streamlit
+        - Generative AI Tools
+        """)
+
+    st.info(
+        "I continue to improve these skills through "
+        "practical projects and continuous learning."
+    )
+
 
 elif page == "Projects":
     st.title("Academic Projects & Practical Work")
@@ -157,54 +216,145 @@ elif page == "Projects":
             st.subheader(title)
             st.write(description)
 
+
+ 
 elif page == "Certifications":
     st.title("Certifications & Learning")
 
-    st.write("""
-    This section will showcase my completed professional
-    learning courses and verified certificates.
+    st.write(
+        "A collection of courses and certifications "
+        "completed during my MBA journey."
+    )
+
+    st.subheader("My Learning Journey")
+
+    st.info(
+        "This section will showcase my completed "
+        "certifications and professional learning."
+    )
+
+    st.markdown("""
+    ### Certification Details
+
+    Add your completed certificates here.
+
+    For each certificate, include:
+    - Course Name
+    - Issuing Platform
+    - Completion Date
+    - Certificate Link
     """)
 
-    courses = [
-        "Agentic Workflows",
-        "GitHub",
-        "Streamlit",
-        "Persistent-Data Tools"
-    ]
+    st.subheader("Continuous Learning")
 
-    for course in courses:
-        with st.container(border=True):
-            st.write(f"**{course}**")
-            st.caption(
-                "Add your certificate and verification link "
-                "after completing the course."
-            )
+    st.write(
+        "I believe in continuous learning and regularly "
+        "work on developing my marketing, business "
+        "and technology skills."
+    )
 
+
+   
 elif page == "AI & Technology":
-    st.title("AI & Technology Learning")
+    st.title("AI & Technology")
+
+    st.write(
+        "Exploring how Artificial Intelligence and "
+        "technology are changing the modern workplace."
+    )
+
+    st.subheader("AI Tools I Explore")
+
+    col1, col2 = st.columns(2)
+
+    with col1:
+        st.markdown("""
+        ### ChatGPT
+        - Research assistance
+        - Content development
+        - Idea generation
+        - Learning support
+
+        ### Canva AI
+        - Visual content creation
+        - Design assistance
+        - Marketing creatives
+        """)
+
+    with col2:
+        st.markdown("""
+        ### Generative AI
+        - Understanding AI applications
+        - Productivity improvement
+        - Business research
+
+        ### Streamlit
+        - Building a professional portfolio
+        - Understanding web applications
+        """)
+
+    st.subheader("AI in Business & Marketing")
 
     st.write("""
-    I am developing my understanding of how AI and digital
-    technologies are changing business operations and
-    professional work.
+    Artificial Intelligence is changing how businesses
+    understand customers, create content, analyse data
+    and make decisions.
 
-    **My learning areas:**
-    - AI-enabled business workflows
-    - Agentic AI concepts
-    - GitHub and version control
-    - Streamlit applications
-    - Data and digital tools
+    I am interested in learning how organisations can
+    use AI to improve marketing activities, customer
+    experience and workplace productivity.
     """)
 
+    st.subheader("My Learning Focus")
+
+    st.markdown("""
+    - Prompt Engineering
+    - AI-powered Marketing
+    - Business Automation
+    - Data-driven Decision Making
+    - Future of Work
+    """)
+
+    st.info(
+        "My focus is on learning and applying AI tools "
+        "responsibly in business and marketing."
+    )
+
+
+    
 elif page == "Contact":
     st.title("Let's Connect")
 
-    st.write("Thank you for visiting my professional portfolio.")
+    st.write("""
+    I am always interested in connecting with
+    professionals, learning from new experiences
+    and exploring opportunities in marketing
+    and business management.
+    """)
 
-    st.write("**Name:** Paras Jalandra")
-    st.write("**Institution:** FIIB, New Delhi")
-    st.write("**LinkedIn:** Add your LinkedIn profile URL")
-    st.write("**Email:** Add your professional email address")
+    st.subheader("Contact Information")
 
-st.sidebar.markdown("---")
-st.sidebar.caption("© 2026 Paras Jalandra | Professional Portfolio")
+    st.markdown(
+        "**Name:** Paras Jalandra"
+    )
+
+    st.markdown(
+        "**Email:** Parasjalandra1510@gmail.com"
+    )
+
+    st.markdown(
+        "**LinkedIn:** [Connect with me](www.linkedin.com/in/parasjalandra)"
+    )
+
+    st.divider()
+
+    st.subheader("Professional Interests")
+
+    st.write("""
+    - Marketing Opportunities
+    - Digital Marketing
+    - Brand Management
+    - Business Strategy
+    - Professional Networking
+    """)
+
