@@ -79,7 +79,21 @@ if page == "Home":
 elif page == "About Me":
     st.title("About Me")
 
-    st.header("Hello, I am Paras Jalandra")
+    
+    col1, col2 = st.columns([1, 3])
+
+    with col1:
+        st.image(
+            "paras-profile.jpg",
+            width=180
+        )
+
+    with col2:
+        st.header("Hello, I am Paras Jalandra")
+        st.subheader(
+            "MBA Student | Business & Marketing Enthusiast"
+        )
+
 
     st.subheader(
         "MBA Student | Business & Marketing Enthusiast"
